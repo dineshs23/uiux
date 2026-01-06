@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UI / UX Visual Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0b1a33, #020617);
+  color: #e5e7eb;
+  padding: 70px;
+}
+
+/* ===== HEADER ===== */
+header {
+  max-width: 1500px;
+  margin: auto;
+  margin-bottom: 80px;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+}
+
+header p {
+  margin-top: 14px;
+  max-width: 700px;
+  color: #9ca3af;
+  line-height: 1.7;
+}
+
+/* ===== SECTION ===== */
+.section {
+  max-width: 1500px;
+  margin: 100px auto;
+}
+
+.section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 35px;
+  padding-left: 18px;
+  border-left: 5px solid #6366f1;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 45px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: #020617;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.12);
+  box-shadow: 0 50px 100px rgba(99,102,241,0.5);
+}
+
+/* ===== IMAGE ===== */
+.card img {
+  width: 100%;
+  border-radius: 16px;
+  display: block;
+}
+
+/* ===== LABEL ===== */
+.label {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  padding: 6px 14px;
+  display: inline-block;
+  border-radius: 999px;
+  background: rgba(99,102,241,0.18);
+  color: #c7d2fe;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  margin-top: 140px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  body {
+    padding: 40px;
+  }
+
+  header h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px;
+  }
+
+  header {
+    margin-bottom: 60px;
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+  }
+
+  header p {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    margin: 70px auto;
+  }
+
+  .section h2 {
+    font-size: 1.6rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .card:hover {
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 18px;
+  }
+
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  .section h2 {
+    font-size: 1.4rem;
+  }
+
+  .label {
+    font-size: 0.7rem;
+    padding: 5px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Dinesh Selvaraj UI / UX Visual Portfolio</h1>
+  <p>
+    High-impact UI designs, UX flows, dashboards, and product interfaces.
+    Designed with clarity, scalability, and modern product thinking.
+  </p>
+</header>
+
+<!-- ================= DESIGN 1 ================= -->
+<section class="section">
+  <h2>Design 1</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="images/Screenshot (2325).png" alt="">
+      <span class="label">Desktop</span>
+    </div>
+    <div class="card">
+      <img src="images/Screenshot (2326).png" alt="">
+      <span class="label">Mobile</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DESIGN 2 ================= -->
+<section class="section">
+  <h2>Design 2</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="images/Screenshot (2327).png" alt="">
+      <span class="label">Desktop</span>
+    </div>
+    <div class="card">
+      <img src="images/Screenshot (2328).png" alt="">
+      <span class="label">Mobile</span>
+    </div>
+    <div class="card">
+      <img src="images/Screenshot (2329).png" alt="">
+      <span class="label">Mobile</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DESIGN 3 ================= -->
+<section class="section">
+  <h2>Design 3</h2>
+  <div class="grid">
+
+    <div class="card"><img src="images/Screenshot (2305).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2306).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2307).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2308).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2309).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2310).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2311).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2312).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2313).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2314).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2315).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2316).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2317).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2318).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2319).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2320).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2321).png"><span class="label">UI</span></div>
+    <div class="card"><img src="images/Screenshot (2322).png"><span class="label">UI</span></div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 · UI/UX Portfolio
+</footer>
+
+</body>
+</html>
+
